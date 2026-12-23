@@ -1,0 +1,40 @@
+{
+  "name": "soroban-wargame",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "17.4.0",
+    "@stellar/varial-sdk": "7.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "vite": "8.4.5"
+  },
+  "scripts": {
+    "start": "node scripts/ensure-deps.mjs && vite build --config web/vite.config.js && vite preview --config web/vite.config.js",
+    "dev": "node scripts/ensure-deps.mjs && vite --config web/vite.config.js",
+    "solve": "node scripts/ensure-deps.mjs && node scripts/solve.mjs",
+    "patch": "node scripts/ensure-deps.mjs && node scripts/patch.mjs",
+    "verify": "node scripts/ensure-deps.mjs && node scripts/verify.mjs",
+    "build:contracts": "stellar contract build",
+    "build:web": "vite build --config web/vite.config.js",
+    "test": "npm run test:rust && npm run test:js",
+    "test:rust": "npm run build:contracts && cargo test",
+    "test:js": "node --test \"tests/*.test.mjs\"",
+    "test:ui": "node --test \"tests/ui/*.test.mjs\"",
+    "test:testnet": "node scripts/solve.mjs all && node scripts/patch.mjs all --reference",
+    "deploy": "npm run build:contracts && node scripts/deploy.mjs",
+    "redeploy": "npm run deploy && node scripts/solve.mjs all --record && node scripts/patch.mjs all --reference --record && node scripts/keep-alive.mjs",
+    "keep-alive": "node scripts/ensure-deps.mjs && node scripts/keep-alive.mjs",
+    "test:e2e": "node --test \"tests/e2e/*.test.mjs\""
+  },
+  "overrides": {
+    "semver": "7.8.6",
+    "axios": "1.23.0"
+  }
+}

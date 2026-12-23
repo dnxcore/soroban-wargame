@@ -1,0 +1,33 @@
+[workspace]
+resolver = "2"
+members = [
+    "contracts/common",
+    "contracts/factory",
+    "contracts/judge",
+    "contracts/examiner",
+    "contracts/puppet",
+    "contracts/play-token",
+    "contracts/levels/*",
+    "contracts/patches/*",
+]
+# Your own patch-mode work (`npm run patch -- <level>`): standalone, ignored by git.
+exclude = ["patches"]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[workspace.dependencies]
+soroban-sdk = "=30.0.0"
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = 0
+strip = "symbols"
+debug-assertions = false
+panic = "abort"
+codegen-units = 1
+lto = true

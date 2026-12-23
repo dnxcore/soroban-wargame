@@ -1,0 +1,96 @@
+{
+  "network": "testnet",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "deployedAt": "2026-12-23T14:54:55.209Z",
+  "deployer": "GAIKA2XKPMQ27YZWDM2DWVXGN4CE4OCRKX2O6EMDXZ7VYQ5MD56I266A",
+  "token": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "factory": "CCJHGPGM7X57HOGI4AEUUAK3PGPDZ5N25VYYIUEEOZLUOU4EHFO5Y3JW",
+  "judge": "CCMDWLFG24GUTK3GSPIBK5Z2JUYJBYX4SJBI637EISFWDV4NZEPBDUJW",
+  "examiner": "CA3MQDOJ3ZR7IRXJWR5AEJAF2QZ4XSTNGD6CLBILWVWR646LGALV2BCL",
+  "judgeLedger": 6402807,
+  "levels": [
+    {
+      "id": 1,
+      "name": "Open Till",
+      "wasmHash": "48a9b71281a575e762600023ef74d4b99537910b8f5f5b59a8015c0683bedae4",
+      "patchHash": "e317bf7e09d5f19e9e53791ce9e7321e8a3dc451066883d3e98a8071c2b37daf"
+    },
+    {
+      "id": 2,
+      "name": "Wrong Signature",
+      "wasmHash": "4bd0ca861be853028c8828811566722c6e679acf5c635c1160b9f136b1b46452",
+      "patchHash": "acfb25687816bc0c914038f5761226138db4a0ca4684dc98538992739648c251"
+    },
+    {
+      "id": 3,
+      "name": "Wrong Shelf",
+      "wasmHash": "879f6c04141b2347427f7d1a7c28455854b02804d5e6fa2b9e639c26e2399f8e",
+      "patchHash": "08912a9ff3345a6676db246d90ab037dae71356edd3d88890212ee7de9f1a13b"
+    },
+    {
+      "id": 4,
+      "name": "Vault Squatter",
+      "wasmHash": "a1f4200dc7f7be0ae226a63117aeb8d4861f0c27f3e0bc076f058080ee15f4ec",
+      "patchHash": "ef83390729caa1eb2b1621bd07468588772f0edcf571325bb52ef17c688ea984"
+    },
+    {
+      "id": 5,
+      "name": "Half Signed",
+      "wasmHash": "131a4678b48f6357c2110ea4f3404cfdef76cebd166dc77b9472e5bf86c719b8",
+      "patchHash": "1b0feeb2c2f618ed6ff5c44784b0a48da104e4ee428b708a384bd124f00e9e48"
+    }
+  ],
+  "wasmHashes": {
+    "factory": "68583c6ef915b3aa3eac030d171cc97f5afb9597accaa900eb72cebce947d6e1",
+    "judge": "1f4ad0e30477f850a35c5220f8973abef186021de0a37927fe144a518e7c4556",
+    "examiner": "a9465e6ff4c068323567d315d6177563194c7e22ea66cbac7286284a14281929",
+    "puppet": "3a57ae09f235e4f84087b2ebdb40a5b98df472a1490d5794dc13f000f4b4269c",
+    "playToken": "821d09bb85131024d843ce9021ad42e8c6b832f638b2ab7da7e9a24e39ea3912"
+  },
+  "transactions": [
+    {
+      "step": "deploy wargame_factory",
+      "hash": "e0bac24e9f67111865508a0e5e17ccbde022d9c02b7bc81d3064320be155c2dc"
+    },
+    {
+      "step": "deploy wargame_examiner",
+      "hash": "1a9d77a2cf49379e60876f3c64ad00b941f30bb1ddc9f9bcd75dc497a72dc9ab"
+    },
+    {
+      "step": "deploy wargame_judge",
+      "hash": "aa7e11fd5183d9c4f13f0de2b9facad72c1c6c190f40971f75d16a5693e9c75f"
+    },
+    {
+      "step": "extend factory instance (120d)",
+      "hash": "ffb93f6749abad4ad743ee217a2c27a6ef99ae4e08b718e0d5eefb2c6090490a"
+    },
+    {
+      "step": "extend judge instance (120d)",
+      "hash": "ecad2563550db56b27366ed146c4ac61e0e8ca03895209215b25ec13f8fc3962"
+    },
+    {
+      "step": "extend examiner instance (120d)",
+      "hash": "83c1437fd0dc26c1157ed65e298c5c43a0e11503a7a4cadafda62ce9499bfbd3"
+    },
+    {
+      "step": "extend level 1 reference instance (120d)",
+      "hash": "922904898615ee40dc9e8e762154fc40754e23688c93fbc16567285a0b77a535"
+    },
+    {
+      "step": "extend level 2 reference instance (120d)",
+      "hash": "9d92fcf2b09fb3135c57e19728a95d66d785c51cdf7e753f5ad323beecfdffe5"
+    },
+    {
+      "step": "extend level 3 reference instance (120d)",
+      "hash": "a8b79aa89d661606ce936df22df76140b6e7461ec9eb26f868aef1678cfb672d"
+    },
+    {
+      "step": "extend level 4 reference instance (120d)",
+      "hash": "4191cc51d82de50f89d8ef6c0b41672990dd5782b1577652eba25ed361ecf822"
+    },
+    {
+      "step": "extend level 5 reference instance (120d)",
+      "hash": "63cccf08baf898d762ebc09e2bf7f457ab5637a1b2f5a9cdfcb8499fd39de78c"
+    }
+  ]
+}

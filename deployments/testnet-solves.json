@@ -1,0 +1,160 @@
+{
+  "judge": "CCMDWLFG24GUTK3GSPIBK5Z2JUYJBYX4SJBI637EISFWDV4NZEPBDUJW",
+  "players": [
+    "GAZOXL46HYAKQKWWTKZDI6G6Y5JDAZBLMATI73BXTWQNRUZQSPR3YB4S",
+    "GAZQIOK53LFC24ZZKMHLA3UEKYBGVPQVSMRC7KOVNUXJUE5ZFUAKIPWP",
+    "GBW4RNK2OJRUGZJVY65XYDFZEBRMP6J4JMDUB5TFI4J7ARBQCJKLEDTQ",
+    "GBGC2LBDDQ6RJK27EA3W666RM5CKFXAMRU26NBQNNPTRJLSKSFZTED7I",
+    "GDPZYORAOI62SKS73Z3NASLY5IVQAI5VNCXHMUTJKETPTJMAPNKTMXG2",
+    "GBHXKHV77W5LNSYMICJX67JTXB7G3WNS7NSZW2DIUFDIFYUORMQA7CSR",
+    "GAKPL2RJ5IZVZ7QL5FVOOX3P7N6JSGIJS4227ZHZFFQBD3IUMO3OVFNH",
+    "GCSRGXCOGCUWWWABSDEKEALKZRI7VKMEPTPO6VVLU7EOQUDZZ6BCDSQD"
+  ],
+  "solves": [
+    {
+      "player": "GAZOXL46HYAKQKWWTKZDI6G6Y5JDAZBLMATI73BXTWQNRUZQSPR3YB4S",
+      "level": 1,
+      "instance": "CDMPGIGTY2D4VXBYDAVURWVKAZDO5RALASKZY5KV6KS4EPZNPSSTQRYN",
+      "ledger": 6402817,
+      "transactions": [
+        {
+          "step": "create",
+          "hash": "0ceb5fba4256b931654c1d9bcc8e81a5ea5cb3aeea80252b651d6903712c962c"
+        },
+        {
+          "step": "withdraw",
+          "hash": "316468d6a100b97f74e9f194f3d9bfd838a8a12d7727bbda075ccac45ddf3f61"
+        },
+        {
+          "step": "submit",
+          "hash": "9f9fa55003d91b18fbdfba27d76a4c500e17e9e43b49da5fee7a4db186ef74f4"
+        }
+      ]
+    },
+    {
+      "player": "GAZOXL46HYAKQKWWTKZDI6G6Y5JDAZBLMATI73BXTWQNRUZQSPR3YB4S",
+      "level": 2,
+      "instance": "CBDAT5R33EECVKO6O74AVKJDGVZAOYO35FHI7ZXB3LWQ5B2BUCF7HFL7",
+      "ledger": 6402823,
+      "transactions": [
+        {
+          "step": "create",
+          "hash": "21bfdc67616553e4c5a83fcb19c3487fa9f2455041a296e05eb92ba4824f688e"
+        },
+        {
+          "step": "transfer",
+          "hash": "03f55141be379a132622623f1443a22a7b12dd6d91ae952cab6efa81f3d57dcd"
+        },
+        {
+          "step": "submit",
+          "hash": "76c9e662f8a290368fb23d567d4173fdf02e9c01aec2f6b4fc6f80cf75d6bda0"
+        }
+      ]
+    },
+    {
+      "player": "GAZOXL46HYAKQKWWTKZDI6G6Y5JDAZBLMATI73BXTWQNRUZQSPR3YB4S",
+      "level": 3,
+      "instance": "CDLVD4YVVFWE4SU7TKTICZ6ZIPR3GQHHQ5PLKXFAJUNB4H57VAEOPZUE",
+      "ledger": 6402830,
+      "transactions": [
+        {
+          "step": "create",
+          "hash": "cdbc81c8dd6a5fe5ad8f83367fe9370fc60e1a39817b06ae8312928d5b2b2c72"
+        },
+        {
+          "step": "claim",
+          "hash": "41a8dcf885b2deb0a14f989d9c47429ff39cea936bdeb3c5ad8097586b4bc14a"
+        },
+        {
+          "step": "claim",
+          "hash": "1aea5da12e68ffad73c9f1f75d874066cd03cbf65338a3a6608a978973d6c3b0"
+        },
+        {
+          "step": "submit",
+          "hash": "175e789df9e190944ea1bfb8e66fe6abdf19063efd7dca94968698297cd3a5ea"
+        }
+      ]
+    },
+    {
+      "player": "GAZOXL46HYAKQKWWTKZDI6G6Y5JDAZBLMATI73BXTWQNRUZQSPR3YB4S",
+      "level": 4,
+      "instance": "CDZI3UN4RD3HC7HUINY457AL7JXMBVF3EPTAWGP3VU4G5POC5LZLQGXR",
+      "ledger": 6402838,
+      "transactions": [
+        {
+          "step": "create",
+          "hash": "19704d906c76ed0e68107e3c59385457a2b998e0e6d8549c007b2f2c527dbf2e"
+        },
+        {
+          "step": "open",
+          "hash": "3e9f78a95a37938e26338d8b6da270fa6746c929d7802ecb283fe2b44da0cef1"
+        },
+        {
+          "step": "collect",
+          "hash": "3048b30e31bc146e17c18abd6d3e2d52b76cf04a5dc0f120104ac6f0ccf168a0"
+        },
+        {
+          "step": "submit",
+          "hash": "10ff44650e80cc62d823d3e4b628949811e05ef6bc30f9460aecb62d4995b2e2"
+        }
+      ]
+    },
+    {
+      "player": "GAZOXL46HYAKQKWWTKZDI6G6Y5JDAZBLMATI73BXTWQNRUZQSPR3YB4S",
+      "level": 5,
+      "instance": "CBJVWK3YERT5MBDPG2QNH66UGCC7MJKRBNTCAMCJQYKOZ5XSXLPRUOUD",
+      "ledger": 6402843,
+      "transactions": [
+        {
+          "step": "create",
+          "hash": "cd0b3af9e6304e8799eb299a32e4fa30bc0afc2feef65d6aad86e8fc7c43542f"
+        },
+        {
+          "step": "deposit",
+          "hash": "1497ff8dd1480892d4e3b6b106252d1891976d03f341130b954e5d866b04be6f"
+        },
+        {
+          "step": "submit",
+          "hash": "b0cda94775de968abb02e995de71a0913c50fa3798f5993b5c00c598aebee39f"
+        }
+      ]
+    }
+  ],
+  "patches": [
+    {
+      "player": "GAZQIOK53LFC24ZZKMHLA3UEKYBGVPQVSMRC7KOVNUXJUE5ZFUAKIPWP",
+      "level": 1,
+      "wasmHash": "e317bf7e09d5f19e9e53791ce9e7321e8a3dc451066883d3e98a8071c2b37daf",
+      "ledger": 6402847,
+      "hash": "54af31846d1deed3fba2f5cf3f9e8c22c5e2c741262da24cdd5bb472ec1e308d"
+    },
+    {
+      "player": "GAZQIOK53LFC24ZZKMHLA3UEKYBGVPQVSMRC7KOVNUXJUE5ZFUAKIPWP",
+      "level": 2,
+      "wasmHash": "acfb25687816bc0c914038f5761226138db4a0ca4684dc98538992739648c251",
+      "ledger": 6402849,
+      "hash": "0c653e0924f3001f716978eb1cafb41b9924090c5723b08659f0abe29b1824cf"
+    },
+    {
+      "player": "GAZQIOK53LFC24ZZKMHLA3UEKYBGVPQVSMRC7KOVNUXJUE5ZFUAKIPWP",
+      "level": 3,
+      "wasmHash": "08912a9ff3345a6676db246d90ab037dae71356edd3d88890212ee7de9f1a13b",
+      "ledger": 6402851,
+      "hash": "e4c596543e7d4b178ceb5a02a7478ae836e7bbd5c9ef0f98b2d17e0feca930fc"
+    },
+    {
+      "player": "GAZQIOK53LFC24ZZKMHLA3UEKYBGVPQVSMRC7KOVNUXJUE5ZFUAKIPWP",
+      "level": 4,
+      "wasmHash": "ef83390729caa1eb2b1621bd07468588772f0edcf571325bb52ef17c688ea984",
+      "ledger": 6402852,
+      "hash": "fdaaa8dd6c71a09a1b99cb57f3637c4e1134fc6586692dbaa94f135d26731d77"
+    },
+    {
+      "player": "GAZQIOK53LFC24ZZKMHLA3UEKYBGVPQVSMRC7KOVNUXJUE5ZFUAKIPWP",
+      "level": 5,
+      "wasmHash": "1b0feeb2c2f618ed6ff5c44784b0a48da104e4ee428b708a384bd124f00e9e48",
+      "ledger": 6402854,
+      "hash": "52a74fa6ab09fa3b2374d9ad5d9d649c07e55d453732cbebe383329adf8aecfa"
+    }
+  ]
+}

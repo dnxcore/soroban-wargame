@@ -1,0 +1,13 @@
+target/
+node_modules/
+web/dist/
+.env
+.keys/
+*.secret
+test_snapshots/
+*.mp4
+.DS_Store
+.claude/
+# Your own patch-mode work, at the repository root only.
+/patches/
+videos/

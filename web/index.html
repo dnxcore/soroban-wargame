@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Soroban Wargame</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <h1>Soroban Wargame</h1>
+        <p>Break a vulnerable contract on Stellar testnet, then fix it. A judge contract checks both.</p>
+      </div>
+      <div id="wallet"></div>
+    </header>
+    <p class="warning">
+      The level contracts are <strong>intentionally vulnerable</strong> training targets. Testnet only.
+      Never reuse their code, and never use a mainnet key here.
+    </p>
+    <nav id="levels" aria-label="Levels"></nav>
+    <main id="level"></main>
+    <section id="scoreboard" aria-labelledby="scoreboard-title">
+      <div class="row">
+        <h2 id="scoreboard-title">Scoreboard</h2>
+        <button id="refresh" type="button">Refresh</button>
+      </div>
+      <div id="scores" aria-live="polite">Loading from testnet…</div>
+    </section>
+    <footer id="footer"></footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
