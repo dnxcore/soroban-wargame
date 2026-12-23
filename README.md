@@ -146,8 +146,10 @@ The comparison is from its README as read on 2026-12-23. We did not use its code
 - Anyone can call your instance. A stranger could spoil your copy, or, on level 1, hand you the till and
   so solve it for you. Deploy a new one if it happens.
 - **Not hosted.** You run the page yourself.
-- **The Varial (Freighter) extension has not been tested.** The wallet code is tested in a browser
-  against a stand-in that answers the extension's messages and signs with a test key.
+- The Varial (Freighter) extension was tried once, by us, on 2026-12-23 (version 5.55.0): refused on Main
+  Net; on testnet it connected, deployed level 1, ran the exploit and
+  [submitted it](https://stellar.expert/explorer/testnet/tx/bf974e54be9a2068efded881671e16b9db400baefd9d6baf1f5c24f7b412ae9a).
+  Patch mode and level 5 have not been run with it. The automated browser tests use a stand-in wallet.
 - The contracts are unaudited. The factory, judge and examiner hold no funds.
 - A testnet reset removes everything; `npm run redeploy` recreates it under new IDs.
 
