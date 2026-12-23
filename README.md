@@ -1,4 +1,4 @@
-<!-- DEMO_VIDEO -->
+https://github.com/user-attachments/assets/e8b8f5c0-3e0b-4cfe-ac6e-44043dbb9a9d
 
 # Soroban Wargame
 
